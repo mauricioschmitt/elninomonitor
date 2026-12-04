@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "status": "El Niño Advisory",
   "synopsis": "El Niño continues to strengthen, with a strong-to-very strong El Niño likely through January-March 2027 (remaining greater than a 79% chance).",
   "discussionDate": "12 nov 2026",
@@ -1003,7 +1003,8 @@
       0.97,
       1.36,
       1.69,
-      2.01
+      2.01,
+      2.15
     ]
   },
   "outlook": {
@@ -1164,7 +1165,7 @@
       2.77,
       2.93,
       2.91,
-      2.46
+      2.45
     ]
   }
 }
