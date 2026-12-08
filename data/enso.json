@@ -1,17 +1,16 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-08",
   "status": "El Niño Advisory",
   "synopsis": "El Niño continues to strengthen, with a strong-to-very strong El Niño likely through January-March 2027 (remaining greater than a 79% chance).",
   "discussionDate": "12 nov 2026",
   "nextUpdate": "10 dez 2026",
-  "weekLabel": "semana centrada em 25 nov 2026",
+  "weekLabel": "semana centrada em 2 dez 2026",
   "prevLabel": "há 4 semanas",
   "regions": {
     "n12": {
-      "week": 5.9,
+      "week": 6.4,
       "prev": 5.5,
       "series": [
-        4.6,
         4.7,
         4.9,
         5.3,
@@ -22,14 +21,14 @@
         5.5,
         5.4,
         5.7,
-        5.9
+        5.9,
+        6.4
       ]
     },
     "n3": {
-      "week": 4.7,
-      "prev": 4.4,
+      "week": 4.9,
+      "prev": 4.3,
       "series": [
-        3.7,
         3.8,
         4.0,
         4.1,
@@ -40,14 +39,14 @@
         4.3,
         4.3,
         4.7,
-        4.7
+        4.7,
+        4.9
       ]
     },
     "n34": {
-      "week": 3.4,
-      "prev": 3.4,
+      "week": 3.5,
+      "prev": 3.3,
       "series": [
-        2.8,
         3.0,
         3.1,
         3.2,
@@ -58,14 +57,14 @@
         3.3,
         3.2,
         3.3,
-        3.4
+        3.4,
+        3.5
       ]
     },
     "n4": {
-      "week": 1.6,
+      "week": 1.4,
       "prev": 1.4,
       "series": [
-        0.8,
         1.0,
         1.1,
         1.3,
@@ -76,7 +75,8 @@
         1.4,
         1.3,
         1.4,
-        1.6
+        1.6,
+        1.4
       ]
     }
   },
