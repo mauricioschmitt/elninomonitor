@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "status": "El Niño Advisory",
   "synopsis": "A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
   "discussionDate": "10 dez 2026",
@@ -1116,9 +1116,8 @@
     ]
   },
   "heat": {
-    "start": "2022-12",
+    "start": "2023-01",
     "values": [
-      -0.23,
       -0.03,
       0.17,
       0.88,
@@ -1165,7 +1164,8 @@
       2.77,
       2.93,
       2.91,
-      2.43
+      2.43,
+      1.58
     ]
   }
 }
